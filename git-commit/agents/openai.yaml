@@ -1,0 +1,4 @@
+interface:
+  display_name: "Git 中文提交"
+  short_description: "在提交代码到 Git 时，自动生成符合项目规范的中文提交信息"
+  default_prompt: "将代码变更整理为符合项目规范的中文提交信息，分析 git diff 后生成语义清晰的中文 commit message"
